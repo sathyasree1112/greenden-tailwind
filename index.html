@@ -1,0 +1,100 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Greenden | HTML & Tailwind CSS</title>
+
+
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-green-50 text-gray-800">
+
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-green-600 text-white shadow">
+<div class="container mx-auto px-6 py-4 flex justify-between items-center">
+<h1 class="text-2xl font-bold">Greenden</h1>
+<ul class="flex gap-6 font-medium">
+<li><a href="#home" class="hover:underline">Home</a></li>
+<li><a href="#products" class="hover:underline">Products</a></li>
+<li><a href="#contact" class="hover:underline">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+
+<!-- ================= HOME SECTION ================= -->
+<section id="home" class="container mx-auto px-6 py-16 text-center">
+<h2 class="text-4xl font-bold text-green-700 mb-4">Welcome to Greenden</h2>
+<p class="text-lg max-w-2xl mx-auto">
+Greenden is a modern, responsive website built using HTML and Tailwind CSS.
+We promote eco‑friendly and plant‑based products with a clean and simple design.
+</p>
+</section>
+<section id="products" class="container mx-auto px-6 py-16">
+<h2 class="text-3xl font-bold text-center text-green-700 mb-10">Our Products</h2>
+
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+<h3 class="text-xl font-semibold mb-2">Indoor Plants</h3>
+<p>Beautiful indoor plants that improve air quality and home aesthetics.</p>
+</div>
+
+
+<div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+<h3 class="text-xl font-semibold mb-2">Garden Tools</h3>
+<p>Eco‑friendly and durable gardening tools for everyday use.</p>
+</div>
+
+
+<div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+<h3 class="text-xl font-semibold mb-2">Organic Soil</h3>
+<p>Premium organic soil mix to help plants grow healthy and strong.</p>
+</div>
+</div>
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+ <section id="contact" class="bg-green-100 py-16">
+<div class="container mx-auto px-6">
+<h2 class="text-3xl font-bold text-center text-green-700 mb-8">Contact Us</h2>
+
+
+<form class="max-w-md mx-auto bg-white p-6 rounded-lg shadow">
+<div class="mb-4">
+<label class="block font-medium mb-1">Name</label>
+<input type="text" class="w-full p-2 border rounded" placeholder="Enter your name" />
+</div>
+
+
+<div class="mb-4">
+<label class="block font-medium mb-1">Email</label>
+<input type="email" class="w-full p-2 border rounded" placeholder="Enter your email" />
+</div>
+
+
+<div class="mb-4">
+<label class="block font-medium mb-1">Message</label>
+<textarea class="w-full p-2 border rounded" rows="4" placeholder="Your message"></textarea>
+</div>
+
+
+<button class="w-full bg-green-600 text-white py-2 rounded hover:bg-green-700">
+Send Message
+</button>
+</form>
+</div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-green-600 text-white text-center py-4">
+<p>&copy; 2025 Greenden. Built using HTML & Tailwind CSS.</p>
+</footer>
+
+
+</body>
+</html>
